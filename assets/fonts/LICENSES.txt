@@ -1,0 +1,9 @@
+Fonts in this folder are open-source and licensed under the SIL Open Font License 1.1
+(https://openfontlicense.org). They are self-hosted so the site makes no third-party requests.
+
+  Fraunces    Copyright The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+  Figtree     Copyright The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+  Yellowtail  Copyright Astigmatic (https://fonts.google.com/specimen/Yellowtail), Apache License 2.0
+
+Icons: Lucide (https://lucide.dev), ISC License. Brand glyphs: Simple Icons (https://simpleicons.org), CC0;
+the brand marks themselves remain trademarks of their owners.
